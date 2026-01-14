@@ -1,0 +1,168 @@
+.login-container-wrp {
+	background: var(--sidebar-bg);
+	min-height: 95dvh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 20px;
+}
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    animation: fadeIn 0.3s ease-out;
+   
+}
+
+.login-card {
+	background-color: white;
+	border-radius: 16px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+	padding: 40px 35px;
+	text-align: center;
+	transition: transform 0.3s ease;
+	max-width: 360px;
+}
+
+ 
+
+.logo-container {
+    margin-bottom: 25px;
+}
+
+.vk-logo {
+    color: #5181b8;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.app-name {
+    font-size: 18px;
+    color: #333;
+    font-weight: 500;
+}
+
+h1 {
+    color: #2b5296;
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.description {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.vk-login-button {
+    background-color: #5181b8;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 16px 24px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(81, 129, 184, 0.3);
+}
+
+.vk-login-button:hover {
+    background-color: #3a6da8;
+    box-shadow: 0 6px 15px rgba(81, 129, 184, 0.4);
+}
+
+.vk-login-button:active {
+    transform: translateY(0);
+}
+
+.vk-icon {
+    margin-right: 12px;
+    font-size: 22px;
+}
+
+.alternative-options {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #eee;
+}
+
+.alternative-title {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.alt-options {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.alt-option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #f5f5f5;
+    color: #555;
+    font-size: 20px;
+    transition: all 0.2s ease;
+}
+
+.alt-option:hover {
+    background-color: #e9e9e9;
+    
+}
+
+.footer-note {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #999;
+    line-height: 1.4;
+}
+
+.footer-note a {
+    color: #5181b8;
+    text-decoration: none;
+}
+
+.footer-note a:hover {
+    text-decoration: underline;
+}
+
+/* Анимация появления */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 25px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    .vk-login-button {
+        padding: 14px 20px;
+        font-size: 16px;
+    }
+}
